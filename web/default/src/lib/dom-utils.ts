@@ -18,6 +18,7 @@ For commercial licensing, please contact support@quantumnous.com
 */
 export function applyFaviconToDom(url: string) {
   if (typeof document === 'undefined' || !url) return
+  if (document.querySelector('link[data-site-icon]')) return
   try {
     const next = new URL(url, window.location.href).href
     const existing =

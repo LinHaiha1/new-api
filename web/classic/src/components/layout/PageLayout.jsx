@@ -111,7 +111,7 @@ const PageLayout = () => {
       document.title = systemName;
     }
     let logo = getLogo();
-    if (logo) {
+    if (logo && !document.querySelector('link[data-site-icon]')) {
       let linkElement = document.querySelector("link[rel~='icon']");
       if (linkElement) {
         linkElement.href = logo;
