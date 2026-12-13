@@ -1,10 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 336" width="336" height="336">
   <style>
     @media (prefers-color-scheme: dark) {
-      .shell { stroke: #fff; stroke-width: 1.5; }
+      .cursor { stroke: #fff; stroke-width: 12; stroke-linejoin: round; }
     }
   </style>
-  <rect class="shell" x="1" y="3" width="30" height="26" rx="11" fill="#151515"/>
-  <rect x="7" y="9" width="18" height="14" rx="5" fill="#fff"/>
-  <rect x="14" y="11" width="4" height="10" rx="2" fill="#ffab00"/>
+  <g transform="rotate(-37 164 164)">
+    <path d="M136 268V330 M192 268V330" fill="none" stroke="#ff9f00" stroke-width="31" stroke-linecap="round"/>
+    <path class="cursor" fill="#000" d="M154 -21Q164 -37 174 -21L302 177Q311 192 294 190L224 181V269Q224 283 210 283H118Q104 283 104 269V181L34 190Q17 192 26 177Z"/>
+  </g>
 </svg>
